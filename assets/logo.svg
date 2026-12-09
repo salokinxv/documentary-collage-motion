@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Square high-contrast editorial documentary collage emblem with ~10% outer margin -->
+  <rect x="26" y="26" width="204" height="204" rx="28" fill="#181614" stroke="#d8b468" stroke-width="5"/>
+  <!-- Film strip sprocket accents (left & right rails) -->
+  <g fill="#d8b468" opacity="0.82">
+    <rect x="38" y="48" width="10" height="14" rx="2"/>
+    <rect x="38" y="76" width="10" height="14" rx="2"/>
+    <rect x="38" y="104" width="10" height="14" rx="2"/>
+    <rect x="38" y="132" width="10" height="14" rx="2"/>
+    <rect x="38" y="160" width="10" height="14" rx="2"/>
+    <rect x="38" y="188" width="10" height="14" rx="2"/>
+    <rect x="208" y="48" width="10" height="14" rx="2"/>
+    <rect x="208" y="76" width="10" height="14" rx="2"/>
+    <rect x="208" y="104" width="10" height="14" rx="2"/>
+    <rect x="208" y="132" width="10" height="14" rx="2"/>
+    <rect x="208" y="160" width="10" height="14" rx="2"/>
+    <rect x="208" y="188" width="10" height="14" rx="2"/>
+  </g>
+  <!-- Torn aged parchment collage sheet tilted slightly -->
+  <polygon points="74,56 184,64 176,188 158,184 142,192 122,186 102,194 84,187 66,191" fill="#ebe2cf" stroke="#2c241b" stroke-width="3"/>
+  <!-- Vintage newsprint ink rules -->
+  <line x1="86" y1="88" x2="164" y2="93" stroke="#2c241b" stroke-width="5" stroke-linecap="round"/>
+  <line x1="85" y1="106" x2="148" y2="110" stroke="#70624f" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Editorial yellow highlighter bar -->
+  <rect x="82" y="122" width="84" height="22" transform="rotate(3 124 133)" fill="#f2c938" opacity="0.92"/>
+  <line x1="88" y1="134" x2="158" y2="138" stroke="#181614" stroke-width="5" stroke-linecap="round"/>
+  <!-- Hand-drawn crimson editorial loop (Hand-Follow-Path motif) -->
+  <path d="M 76 124 C 98 106, 164 110, 174 130 C 182 146, 158 164, 118 162 C 82 160, 68 144, 80 126" fill="none" stroke="#c42020" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Antique brass loupe ring accent bottom-right -->
+  <circle cx="164" cy="166" r="24" fill="#181614" fill-opacity="0.28" stroke="#d8b468" stroke-width="6"/>
+  <line x1="181" y1="183" x2="198" y2="200" stroke="#a66838" stroke-width="9" stroke-linecap="round"/>
+</svg>

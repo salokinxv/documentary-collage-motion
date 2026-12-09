@@ -1,0 +1,21 @@
+{
+  "name": "documentary-collage-motion",
+  "displayName": "Documentary Collage Motion Studio (PT-BR)",
+  "version": "2.1.0",
+  "description": "Motor de produção de vídeos documentais em colagem mista (9:16, 16:9 e 1:1) com HyperFrames, entradas físicas GSAP, cortes sem costura (Speed-Blur Seam Law), rotoscopia 35mm do archive.org, recortes BiRefNet, áudio broadcast (-14 LUFS) sincronizado por palavra, acabamentos Look A (10fps CRT), Look B (12fps Pergaminho) e Look C (10fps Jornal) e auditoria visual obrigatória em 3 Gates.",
+  "author": {
+    "name": "Nícolas Bortoluzzi (v2.1 PT-BR, baseado na v2.0 de Paul Dantas / 99phx)",
+    "url": "https://github.com/salokinxv"
+  },
+  "homepage": "https://github.com/salokinxv/documentary-collage-motion",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/salokinxv/documentary-collage-motion"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Crie um vídeo documental em colagem mista 9:16 de 30 segundos sobre a história do GPS no Look B virando Look A, com narração em português, efeitos sonoros sincronizados, entradas físicas e auditoria nos 3 Gates visuais",
+    "Transforme um roteiro de 30s em 12 beats táteis com rotoscopia 35mm, Polaroids, Hand-Follow-Path, áudio -14 LUFS e transições físicas sem costura",
+    "Audite e eleve um projeto HyperFrames aplicando a Lei Anti-Slop, Speed-Blur Seam Law, entradas físicas e o loop de 3 Gates visuais"
+  ]
+}
